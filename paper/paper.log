@@ -1748,3 +1748,6 @@
 2026-12-28 00:45:44  INFO    strategy: slow_trend breakout {'lookback': 480, 'stop_atr': 12.0, 'max_positions': 5} (settings from config.PAPER_PARAMS_FALLBACK), paper pot $135.00
 2026-12-28 00:46:28  INFO    catching up on 4 missed hours
 2026-12-28 00:46:28  INFO    candle 2026-12-27 23:00 done | equity $135.00 | cash $135.00 | holding: none
+2026-12-28 07:52:01  INFO    strategy: slow_trend breakout {'lookback': 480, 'stop_atr': 12.0, 'max_positions': 5} (settings from config.PAPER_PARAMS_FALLBACK), paper pot $135.00
+2026-12-28 07:52:44  INFO    catching up on 7 missed hours
+2026-12-28 07:52:44  INFO    candle 2026-12-28 06:00 done | equity $135.00 | cash $135.00 | holding: none
